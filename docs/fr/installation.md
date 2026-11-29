@@ -76,7 +76,7 @@ télécharge s'il manque) ; environ 90 Mo ; une connexion Internet. Aucune
 version pour Mac ni pour Linux.
 
 1. Ouvrez les
-   [versions publiées](https://github.com/madriz/homegadgets-tools/releases) de
+   [versions publiées](https://github.com/madriz/homegadgets-tools/releases/latest) de
    ce dépôt et téléchargez `HomeGadgets-windows-x64-setup.exe` depuis la plus
    récente. Notez le SHA-256 indiqué dans ses notes de version (aussi dans
    `SHA256SUMS.txt`).

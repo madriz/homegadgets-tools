@@ -30,7 +30,7 @@ There is no Mac or Linux version.
 ## Install
 
 1. Open this repository's
-   [Releases](https://github.com/madriz/homegadgets-tools/releases) and
+   [Releases](https://github.com/madriz/homegadgets-tools/releases/latest) and
    download `HomeGadgets-windows-x64-setup.exe` from the newest release. Note
    the SHA-256 printed in its release notes (also in `SHA256SUMS.txt` on that
    release).

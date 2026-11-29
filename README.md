@@ -13,7 +13,7 @@ one is, where it stands, how to install it, and what it sends.
 There is no source code in this repository. The MCP server and the API are
 hosted services, the extension is installed from the Chrome Web Store, and the
 Price Now installer is attached to this repository's
-[Releases](https://github.com/madriz/homegadgets-tools/releases).
+[Releases](https://github.com/madriz/homegadgets-tools/releases/latest).
 
 ## The tools
 
@@ -145,7 +145,7 @@ WebView2 (already in Windows 11; the installer downloads it if missing); about
 There is no Mac or Linux version.
 
 **Download:** `HomeGadgets-windows-x64-setup.exe` from this repository's
-[Releases](https://github.com/madriz/homegadgets-tools/releases). Each release
+[Releases](https://github.com/madriz/homegadgets-tools/releases/latest). Each release
 lists the file's SHA-256.
 
 **Install:**

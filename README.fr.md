@@ -14,7 +14,7 @@ envoie.
 Ce dépôt ne contient aucun code source. Le serveur MCP et l'API sont des
 services hébergés, l'extension s'installe depuis le Chrome Web Store, et le
 programme d'installation de Price Now est joint aux
-[versions publiées](https://github.com/madriz/homegadgets-tools/releases) de ce
+[versions publiées](https://github.com/madriz/homegadgets-tools/releases/latest) de ce
 dépôt.
 
 ## Les outils
@@ -123,7 +123,7 @@ aucune version pour Mac ni pour Linux.
 **Installation :**
 
 1. Téléchargez `HomeGadgets-windows-x64-setup.exe` depuis les
-   [versions publiées](https://github.com/madriz/homegadgets-tools/releases).
+   [versions publiées](https://github.com/madriz/homegadgets-tools/releases/latest).
 2. Vérifiez le SHA-256 dans PowerShell, depuis le dossier où vous l'avez
    enregistré :
    `Get-FileHash .\HomeGadgets-windows-x64-setup.exe -Algorithm SHA256`.

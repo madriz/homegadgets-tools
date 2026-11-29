@@ -38,6 +38,24 @@ the owner approves it.
 - Price Now for Windows: 0.4.2611 (Experimental), installer not code-signed.
   A newer monthly build replaces it before 2026-12-06.
 
+## Price Now downloads
+
+One download location: the Releases page of this repository,
+<https://github.com/madriz/homegadgets-tools/releases/latest>. Only the current
+version is downloadable. Earlier versions are listed below as history; their
+installers are not offered.
+
+The app's update link points to the same address. The earlier repository,
+`madriz/homegadgets-downloads`, is archived and its README points here.
+
+### Version history
+
+| Version | Date (UTC) | State |
+|---|---|---|
+| 0.4.2611 | 2026-11-18 | Test build (pre-release). Experimental, installer not code-signed. Current. |
+| 0.4.2610 | 2026-10-10 | Test build (pre-release). Price Now no longer froze the window during a lookup. Replaced by 0.4.2611. |
+| 0.3.2610 | 2026-10-09 | First build. Withdrawn to a pre-release. Replaced by 0.4.2610. |
+
 ## 2026-07-29
 
 - Repository scaffold: README, CHANGELOG, LICENSE.
