@@ -1,57 +1,60 @@
 > [!CAUTION]
-> **EXPERIMENTAL SOFTWARE. USE AT YOUR OWN RISK.** Price Now is experimental and provided "as is", without warranty of any kind. HomeGadgets accepts no liability for any loss or damage arising from its download, installation or use, to the extent the law allows. The installer is not code-signed, so Windows will show a warning. Prices it returns may be wrong, incomplete or out of date: always check the retailer before you buy. Do not install it if you do not accept these terms.
+> **Experimental software. Use at your own risk. Provided as is, with no warranty. HomeGadgets accepts no liability for its use.**
 
-> [!CAUTION]
-> **LOGICIEL EXPÉRIMENTAL. UTILISATION À VOS PROPRES RISQUES.** Price Now est expérimental et fourni « tel quel », sans garantie d'aucune sorte. Dans la mesure permise par la loi, HomeGadgets n'accepte aucune responsabilité pour toute perte ou tout dommage découlant de son téléchargement, de son installation ou de son utilisation. Le programme d'installation n'est pas signé numériquement, donc Windows affichera un avertissement. Les prix qu'il donne peuvent être erronés, incomplets ou périmés : vérifiez toujours auprès du détaillant avant d'acheter. Ne l'installez pas si vous n'acceptez pas ces conditions.
+## What it does
 
-# HomeGadgets Price Now 0.4.2611 for Windows (Experimental)
+Price Now searches the HomeGadgets catalogue of Canadian electronics and appliance prices, then checks a product's price live at the retailers, from your own computer, at the moment you ask. Each result shows the price we recorded and its date, and the live check shows what each retailer's page says now.
 
-A Windows app that searches the HomeGadgets catalogue and checks a product's
-price live, from your own computer, at the moment you ask.
+<!-- SCREENSHOT PENDING: the app window (owner to add before publishing) -->
 
-| | |
-|---|---|
-| File | `HomeGadgets-windows-x64-setup.exe` |
-| Size | 93,831,026 bytes |
-| SHA-256 | `23366368c86c319085a127efab24b7cd8ee8a660d32ff711273acc17d00d61c1` |
-| Built | 2026-11-18 |
-| Stops working | 2026-12-06, 00:00 local time |
-| Code-signed | No |
+## Who it's for
 
-## Before you run it
+Windows 10 or Windows 11, 64-bit. There is no Mac or Linux version.
 
-1. Check the file. In PowerShell, in the folder you saved it to:
+## Install
 
-   ```powershell
-   Get-FileHash .\HomeGadgets-windows-x64-setup.exe -Algorithm SHA256
-   ```
+1. Download `HomeGadgets-windows-x64-setup.exe` below.
+2. Check the file (next section). If the SHA-256 does not match, do not run it.
+3. Run it. Windows shows "Windows protected your PC": choose **More info**, then **Run anyway**.
+4. Read the notice on the installer's first screen, tick **I accept**, and finish the installer.
 
-   The value must equal the SHA-256 above (also in `SHA256SUMS.txt`).
-   **If the checksum does not match, do not run it.**
-2. Windows shows "Windows protected your PC" because the installer is not
-   code-signed. Choose **More info**, then **Run anyway**.
-3. On the installer's first screen, read the notice and tick **I accept**.
+The installer is not code-signed, which is why Windows shows that warning.
 
-Step by step, with what to do if something goes wrong:
-<https://github.com/madriz/homegadgets-tools/blob/main/docs/price-now.md>
-(français : <https://github.com/madriz/homegadgets-tools/blob/main/docs/fr/installation.md#price-now-windows>).
+<!-- SCREENSHOT PENDING: "Windows protected your PC" after More info (owner to add before publishing) -->
 
-## Requirements
+## Check the file
 
-Windows 10 or Windows 11, 64-bit. Microsoft Edge WebView2 (the installer
-downloads it if missing). An internet connection. No Mac or Linux version.
+SHA-256 of `HomeGadgets-windows-x64-setup.exe` (also in `SHA256SUMS.txt`):
 
-## What is in this version
+```
+04bb254b601c127fae19f015fd6652ee4555992e5fcfdf860e9faad340b39383
+```
 
-- Catalogue search with the price we recorded and its date.
-- Price Now: a live check of a product's price at the retailers, from your
-  computer.
-- 50 live checks a day; 100 catalogue searches a day per install.
-- English and French.
+In PowerShell, in the folder you saved it to:
 
-## Licence
+```powershell
+Get-FileHash .\HomeGadgets-windows-x64-setup.exe -Algorithm SHA256
+```
 
-Free to download and use. Not open source. No redistribution. No warranty and
-no liability. It may stop working or expire without notice. Full text:
-`PRICE_NOW_LICENSE.md` (attached) and
-<https://github.com/madriz/homegadgets-tools/blob/main/PRICE_NOW_LICENSE.md>.
+## What data it sends
+
+To the HomeGadgets server (`mcp.homegadgets.ca`):
+
+- What you type in the search box, and the product a live check is for.
+- A random install id made on your computer, and the app's version and build date.
+- Usage notes: first run, each launch, each search (the text typed), each product looked up, and for a live check how many retailers answered, how long it took and whether it worked.
+
+It never sends your name, email, account, location, browsing history or any price you see, and the server keeps no IP address for the usage notes. A live check opens the retailer's own page from your computer, so that retailer sees your IP address, as with any visit.
+
+## When this version stops working
+
+This version (0.4.2611, built 2026-11-30) stops working on **2027-01-31** at 00:00 your local time. It then shows "This version has expired" with a button that opens the latest release on this page: <https://github.com/madriz/homegadgets-tools/releases/latest>.
+
+## Uninstall
+
+Settings > Apps > Installed apps > HomeGadgets > Uninstall.
+
+## Links
+
+- <https://www.homegadgets.ca/apps>
+- Privacy policy: <https://www.homegadgets.ca/price-now/privacy>
