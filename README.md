@@ -3,7 +3,11 @@
 [Français](README.fr.md)
 
 > [!CAUTION]
-> **EXPERIMENTAL SOFTWARE. USE AT YOUR OWN RISK.** Price Now is experimental and provided "as is", without warranty of any kind. HomeGadgets accepts no liability for any loss or damage arising from its download, installation or use, to the extent the law allows. The installer is not code-signed, so Windows will show a warning. Prices it returns may be wrong, incomplete or out of date: always check the retailer before you buy. Do not install it if you do not accept these terms.
+> **Experimental software. Use at your own risk. Provided as is, with no warranty. HomeGadgets accepts no liability for its use.**
+>
+> This covers Price Now, the Windows app. Its installer is not code-signed, so Windows shows a warning. Prices it returns may be wrong, incomplete or out of date: check the retailer before you buy.
+
+**[Download the latest version of Price Now](https://github.com/madriz/homegadgets-tools/releases/latest)** (Windows 10 or 11, 64-bit).
 
 [HomeGadgets.ca](https://www.homegadgets.ca) compares what Canadian retailers
 charge for electronics and appliances, in Canadian dollars. This repository is
@@ -166,15 +170,21 @@ shows the price we recorded and its date. Choose **Price Now** on a result to
 check it live.
 
 **Limits:** 50 live checks a day; 100 catalogue searches a day per install.
-Each version stops working on a set date (the first Sunday of the month after
-it was built) and asks you to install the new one.
+Each version stops working on a set date, stated in its release notes, and then
+asks you to install the new one from
+[Releases](https://github.com/madriz/homegadgets-tools/releases/latest).
 
 **Uninstall:** Settings > Apps > Installed apps > HomeGadgets > Uninstall.
 
 **What it sends:** to the HomeGadgets server (`mcp.homegadgets.ca`): what you
 typed in the search box or the product a live check is for, a random install id
 made on your computer, and the app's name, version, build date and app
-identifier. No account, name, email, location or browsing history. A live
+identifier. Since version 0.4.2611 (built 2026-11-30) it also sends usage
+notes: first run, each launch, each search (the text typed), each product
+looked up, and for a live check how many retailers answered, how long it took
+and whether it worked. Never a price. It never sends an account, name, email,
+location or browsing history, and the server keeps no IP address for these
+notes. A live
 check contacts the retailer's website directly from your computer, so that
 retailer sees your IP address, as with any visit.
 

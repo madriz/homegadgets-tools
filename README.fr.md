@@ -3,7 +3,11 @@
 [English](README.md)
 
 > [!CAUTION]
-> **LOGICIEL EXPÉRIMENTAL. UTILISATION À VOS PROPRES RISQUES.** Price Now est expérimental et fourni « tel quel », sans garantie d'aucune sorte. Dans la mesure permise par la loi, HomeGadgets n'accepte aucune responsabilité pour toute perte ou tout dommage découlant de son téléchargement, de son installation ou de son utilisation. Le programme d'installation n'est pas signé numériquement, donc Windows affichera un avertissement. Les prix qu'il donne peuvent être erronés, incomplets ou périmés : vérifiez toujours auprès du détaillant avant d'acheter. Ne l'installez pas si vous n'acceptez pas ces conditions.
+> **Logiciel expérimental. Utilisation à vos propres risques. Fourni tel quel, sans garantie. HomeGadgets n'accepte aucune responsabilité quant à son utilisation.**
+>
+> Cela vise Price Now, l'application Windows. Son programme d'installation n'est pas signé numériquement, donc Windows affiche un avertissement. Les prix qu'elle donne peuvent être erronés, incomplets ou périmés : vérifiez auprès du détaillant avant d'acheter.
+
+**[Télécharger la dernière version de Price Now](https://github.com/madriz/homegadgets-tools/releases/latest)** (Windows 10 ou 11, 64 bits).
 
 [HomeGadgets.ca](https://www.homegadgets.ca/fr) compare les prix des
 détaillants canadiens pour l'électronique et les électroménagers, en dollars
@@ -138,8 +142,9 @@ aucune version pour Mac ni pour Linux.
 
 **Limites :** 50 vérifications en direct par jour ; 100 recherches dans le
 catalogue par jour pour chaque installation. Chaque version cesse de
-fonctionner à une date fixe (le premier dimanche du mois qui suit sa
-construction) et vous demande d'installer la nouvelle.
+fonctionner à une date fixe, indiquée dans ses notes de version, puis vous
+demande d'installer la nouvelle depuis les
+[versions publiées](https://github.com/madriz/homegadgets-tools/releases/latest).
 
 **Désinstallation :** Paramètres > Applications > Applications installées >
 HomeGadgets > Désinstaller.
@@ -148,7 +153,12 @@ HomeGadgets > Désinstaller.
 que vous avez tapé ou le produit visé par une vérification en direct, un
 identifiant d'installation aléatoire créé sur votre ordinateur, ainsi que le
 nom, la version, la date de construction et l'identifiant de l'application.
-Aucun compte, nom, courriel, emplacement ni historique de navigation. Une
+Depuis la version 0.4.2611 (construite le 2026-11-30), elle envoie aussi des
+notes d'utilisation : premier lancement, chaque lancement, chaque recherche (le
+texte tapé), chaque produit consulté et, pour une vérification en direct, le
+nombre de détaillants qui ont répondu, la durée et le résultat. Jamais un prix.
+Elle n'envoie jamais de compte, nom, courriel, emplacement ni historique de
+navigation, et le serveur ne garde aucune adresse IP pour ces notes. Une
 vérification en direct communique directement avec le site du détaillant
 depuis votre ordinateur ; ce détaillant voit votre adresse IP, comme pour toute
 visite. Confidentialité : <https://www.homegadgets.ca/fr/privacy>.
