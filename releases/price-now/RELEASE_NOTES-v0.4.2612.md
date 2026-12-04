@@ -27,7 +27,7 @@ The installer is not code-signed, which is why Windows shows that warning.
 SHA-256 of `HomeGadgets-windows-x64-setup.exe` (also in `SHA256SUMS.txt`):
 
 ```
-7994a976de48c2e86846e002790a0567ab0891f3a3d9b50c398e15d9eb87caa9
+a39fc2428c3abd127bfc3fdc17d74b0b66e5ddf9f99bffab39204d706f749194
 ```
 
 In PowerShell, in the folder you saved it to:
@@ -48,7 +48,7 @@ It never sends your name, email, account, location, browsing history or any pric
 
 ## When this version stops working
 
-This version (0.4.2612, built 2026-12-03) stops working on **2027-01-03** at 00:00 your local time. It then shows "This version has expired" with a button that opens the latest release on this page: <https://github.com/madriz/homegadgets-tools/releases/latest>.
+This version (0.4.2612, built 2026-12-04) stops working on **2027-01-31** at 00:00 your local time. It then shows "This version has expired" with a button that opens the latest release on this page: <https://github.com/madriz/homegadgets-tools/releases/latest>.
 
 ## Uninstall
 

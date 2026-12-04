@@ -179,7 +179,7 @@ asks you to install the new one from
 **What it sends:** to the HomeGadgets server (`mcp.homegadgets.ca`): what you
 typed in the search box or the product a live check is for, a random install id
 made on your computer, and the app's name, version, build date and app
-identifier. Since version 0.4.2612 (built 2026-12-03) it also sends usage
+identifier. Since version 0.4.2612 (built 2026-12-04) it also sends usage
 notes: first run, each launch, each search (the text typed), each product
 looked up, and for a live check how many retailers answered, how long it took
 and whether it worked. Never a price. It never sends an account, name, email,

@@ -1,1 +1,1 @@
-7994a976de48c2e86846e002790a0567ab0891f3a3d9b50c398e15d9eb87caa9  HomeGadgets-windows-x64-setup.exe
+a39fc2428c3abd127bfc3fdc17d74b0b66e5ddf9f99bffab39204d706f749194  HomeGadgets-windows-x64-setup.exe

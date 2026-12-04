@@ -153,7 +153,7 @@ HomeGadgets > Désinstaller.
 que vous avez tapé ou le produit visé par une vérification en direct, un
 identifiant d'installation aléatoire créé sur votre ordinateur, ainsi que le
 nom, la version, la date de construction et l'identifiant de l'application.
-Depuis la version 0.4.2612 (construite le 2026-12-03), elle envoie aussi des
+Depuis la version 0.4.2612 (construite le 2026-12-04), elle envoie aussi des
 notes d'utilisation : premier lancement, chaque lancement, chaque recherche (le
 texte tapé), chaque produit consulté et, pour une vérification en direct, le
 nombre de détaillants qui ont répondu, la durée et le résultat. Jamais un prix.
