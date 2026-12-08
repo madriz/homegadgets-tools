@@ -18,7 +18,7 @@ https://www.homegadgets.ca/public/v1
 |--------|---------------|-----------|---------|
 | Anonymous | Nothing. No account, no email, no key. | 25 lookups a day per caller, at most 5 products per answer | Recorded prices: the two cheapest in-stock offers plus a count of Canadian retailers carrying the item |
 | Free key | The form on <https://www.homegadgets.ca/api>: your name and email. The key is shown once; keep it. | 500 lookups a day per key, 30 a minute | Same answer shape as anonymous |
-| Live tier | Keys are issued by hand to approved partners. Ask through <https://www.homegadgets.ca/contact> and say what you are building. | Per key | A price fetched at the moment you ask, with the full per-retailer offer list. A job can take up to about 90 seconds: submit it, then poll. See <https://www.homegadgets.ca/api#live>. |
+| Live tier | Keys are issued by hand to approved partners. Ask through <https://www.homegadgets.ca/contact> and say what you are building. | Per key | A price fetched at the moment you ask, with the full per-retailer offer list. Submit a job, then poll for the result. See <https://www.homegadgets.ca/api#live>. |
 
 ## Use
 

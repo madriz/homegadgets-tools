@@ -12,20 +12,20 @@ Licence: [PRICE_NOW_LICENSE.md](../PRICE_NOW_LICENSE.md) (not the MIT licence).
 
 A Windows desktop app. It searches the HomeGadgets catalogue and shows the
 price we recorded for each product, with its date. Its **Price Now** button
-checks a product's price live: the app reads the retailers' own pages from your
-computer and your internet connection, at the moment you ask, and shows what
-they charge, cheapest first. Each live row says whether it was read from the
-retailer just now or is a price we recorded, with the date.
+checks a product's price live, from your computer and your internet connection,
+at the moment you ask, and shows what the retailers charge, cheapest first.
+Each row says whether it is a live price or a price we recorded, with the
+date.
 
 ## System requirements
 
 * Windows 10 or Windows 11, 64-bit.
 * Microsoft Edge WebView2. Windows 11 already has it. If it is missing, the
   installer downloads it, so the first install needs an internet connection.
-* About 90 MB for the installer.
+* 94.7 MB for the installer.
 * An internet connection whenever you use the app.
 
-There is no Mac or Linux version.
+macOS and Linux will come soon.
 
 ## Install
 
@@ -88,9 +88,7 @@ the file name is `HomeGadgets-windows-x64-setup.exe`, then choose
 1. Open HomeGadgets.
 2. Type a product name, brand or model number in the search box.
 3. Each result shows the price we recorded and its date.
-4. Choose **Price Now** on a result to check it live. A live check waits on the
-   retailers and can take a while. It covers only the retailers that answer at
-   that moment.
+4. Choose **Price Now** on a result to check it live.
 
 ## Limits
 
@@ -101,8 +99,6 @@ the file name is `HomeGadgets-windows-x64-setup.exe`, then choose
   Sunday of the month after the month it was built in, and asks you to install
   the new one. The date is in each release's notes. HomeGadgets can also switch
   the app off at any time.
-* Some retailers refuse automated page reads or change their pages; then a live
-  check fails or finds nothing.
 * Taxes, delivery, installation and fees are not included unless the app says
   so. Stock is not guaranteed.
 
@@ -117,7 +113,7 @@ Settings > Apps > Installed apps > HomeGadgets > Uninstall.
 | "Windows protected your PC" | See [Windows protected your PC](#windows-protected-your-pc). Verify the SHA-256 first. |
 | The installer stops at the notice | Tick **I accept**. The install cannot continue without it. |
 | The app says this version has stopped working | Download and install the newest release. Changing your computer's date does not keep an expired version working. |
-| A live check finds nothing for a retailer | That retailer did not answer or refused the read. Try again later, or check the retailer's page. |
+| A live check finds nothing for a retailer | Try again later, or check the retailer's page. |
 | The daily limit is reached | Live checks and searches reset at 00:00 UTC. |
 | The installer fails on WebView2 | Connect to the internet and run the installer again, or install Microsoft Edge WebView2 from Microsoft first. |
 
@@ -134,9 +130,8 @@ sends:
 There is no account. The app sends no name, email address, location or browsing
 history, and the language you choose stays on your computer.
 
-A live check contacts the retailer's website directly from your computer and
-your internet connection, the same way your browser would. That retailer sees
-your IP address, as with any visit.
+A live check runs on your computer and your own internet connection, so the
+retailers involved see your IP address, as with any visit.
 
 Retailer links go through homegadgets.ca. Some are affiliate links, and
 HomeGadgets may earn a commission if you buy; it costs you nothing extra and
@@ -149,8 +144,8 @@ HomeGadgets privacy policy: <https://www.homegadgets.ca/privacy>.
 
 **Is it free?** Yes. It is free to download and use. It is not open source.
 
-**Why is it called experimental?** It is early software. It may misbehave, and
-its live checks depend on retailer pages that change.
+**Why is it called experimental?** It is early software. It may misbehave,
+and a live check may find nothing for some retailers.
 
 **Why is the installer not signed?** It ships unsigned for now. The SHA-256 in
 the release notes lets you check the file you downloaded.
@@ -158,7 +153,7 @@ the release notes lets you check the file you downloaded.
 **Why did my version stop working?** Each version stops on a set date (in its
 release notes). A new version is published before that date; install it.
 
-**Is there a Mac or Linux version?** No.
+**Is there a Mac or Linux version?** Not yet. macOS and Linux will come soon.
 
 **Can I redistribute the installer?** No. See
 [PRICE_NOW_LICENSE.md](../PRICE_NOW_LICENSE.md).

@@ -1,0 +1,7 @@
+{
+  "_comment": "The version of each tool as published. Update this file in the same commit as the README at each release; tests/version_check.py fails when a README states another number.",
+  "chrome_extension": "0.5.0",
+  "android_app": "1.1.0",
+  "android_app_live": false,
+  "price_now": "0.4.2612"
+}

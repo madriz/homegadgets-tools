@@ -49,7 +49,7 @@ curl -H "X-API-Key: VOTRE_CLE" "https://www.homegadgets.ca/public/v1/price?mpn=9
 
 ## Extension de navigateur
 
-HomeGadgets Price Check, version 0.4.5. Offerte dans Chrome ; pas encore dans
+HomeGadgets Price Check, version 0.5.0. Offerte dans Chrome ; pas encore dans
 Microsoft Edge Add-ons.
 
 1. Ouvrez la fiche dans Chrome :
@@ -59,8 +59,18 @@ Microsoft Edge Add-ons.
    pièce de casse-tête).
 
 Chrome 111 ou plus récent. Pour la retirer : clic droit sur son icône, puis
-**Supprimer de Chrome**. Politique de confidentialité :
-<https://www.homegadgets.ca/fr/extension#privacy>.
+**Supprimer de Chrome**.
+
+La première fois que vous ouvrez le panneau, il vous demande d'accepter le
+contrat de licence : <https://www.homegadgets.ca/fr/extension/licence>. Les
+liens de commission (liens d'affiliation) ne sont utilisés qu'après votre
+acceptation. D'ici là, le panneau affiche quand même les prix, et ses liens
+vers les détaillants sont des liens ordinaires sans étiquette d'affiliation.
+
+Autorisations : `activeTab`, `scripting` et `storage` (votre choix de langue,
+votre réponse à l'écran de licence et un nombre aléatoire pour les
+statistiques anonymes, conservés sur votre appareil). Politique de
+confidentialité : <https://www.homegadgets.ca/fr/extension#privacy>.
 
 ## Price Now (Windows)
 
@@ -72,8 +82,8 @@ licence MIT).
 
 **Configuration requise :** Windows 10 ou Windows 11, 64 bits ; Microsoft Edge
 WebView2 (déjà présent dans Windows 11 ; le programme d'installation le
-télécharge s'il manque) ; environ 90 Mo ; une connexion Internet. Aucune
-version pour Mac ni pour Linux.
+télécharge s'il manque) ; 94,7 Mo ; une connexion Internet. macOS et Linux
+arriveront bientôt.
 
 1. Ouvrez les
    [versions publiées](https://github.com/madriz/homegadgets-tools/releases/latest) de

@@ -1,7 +1,21 @@
 # Changelog
 
 All notable changes to the HomeGadgets.ca Tools repository and the tools it
-documents are listed here. Dates are UTC.
+documents are listed here. Dates are UTC. [Français](CHANGELOG.fr.md)
+
+## 2026-12-08
+
+- 2026-12-08: Chrome extension version 0.4.5 changed to 0.5.0 in the READMEs, `docs/browser-extension.md` and `docs/fr/installation.md`.
+- 2026-12-08: Chrome extension licence screen documented: commission (affiliate) links are used only after you accept the licence at <https://www.homegadgets.ca/extension/licence>; plain links otherwise.
+- 2026-12-08: Chrome extension `storage` permission and privacy text now say that your answer to the licence screen is kept on your device, and that after you accept a retailer link carries a short marker.
+- 2026-12-08: Price Now: "There is no Mac or Linux version" replaced by "macOS and Linux will come soon" in the README, `docs/price-now.md` and the 0.4.2612 release notes.
+- 2026-12-08: Price Now installer size stated as 94.7 MB.
+- 2026-12-08: Price Now current version (0.4.2612, stops working 2027-01-31) stated in both READMEs.
+- 2026-12-08: Wording on how a live check works removed from the README, `docs/price-now.md` and the 0.4.2612 and 0.4.2611 release notes; the Live tier duration removed from the README and `docs/public-api.md`.
+- 2026-12-08: The five tools (Android app, Chrome extension, Price Now for Windows, MCP server, API) named in the opening paragraph and the table of both READMEs.
+- 2026-12-08: French release notes for Price Now 0.4.2612 (`releases/price-now/RELEASE_NOTES-v0.4.2612.fr.md`) and a French changelog (`CHANGELOG.fr.md`).
+- 2026-12-08: `tests/disclosure_check.py` added: fails when a text file describes how prices are collected or checked, or lists which retailers are covered.
+- 2026-12-08: `tests/version_check.py` and `versions.json` added: fail when a README states a version other than the published one. Both checks are described in `CONTRIBUTING.md`.
 
 ## [Unreleased]
 

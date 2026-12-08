@@ -3,13 +3,13 @@
 
 ## What it does
 
-Price Now searches the HomeGadgets catalogue of Canadian electronics and appliance prices, then checks a product's price live at the retailers, from your own computer, at the moment you ask. Each result shows the price we recorded and its date, and the live check shows what each retailer's page says now.
+Price Now searches the HomeGadgets catalogue of Canadian electronics and appliance prices, then checks a product's price live, from your own computer, at the moment you ask. Each result shows the price we recorded and its date, and the live check shows the price each retailer charges now.
 
 ![The Price Now window](https://raw.githubusercontent.com/madriz/homegadgets-tools/main/docs/images/price-now-app-window.png)
 
 ## Who it's for
 
-Windows 10 or Windows 11, 64-bit. There is no Mac or Linux version.
+Windows 10 or Windows 11, 64-bit. The installer is 94.7 MB. macOS and Linux will come soon.
 
 ## Install
 
@@ -44,7 +44,7 @@ To the HomeGadgets server (`mcp.homegadgets.ca`):
 - A random install id made on your computer, and the app's version and build date.
 - Usage notes: first run, each launch, each search (the text typed), each product looked up, and for a live check how many retailers answered, how long it took and whether it worked.
 
-It never sends your name, email, account, location, browsing history or any price you see, and the server keeps no IP address for the usage notes. A live check opens the retailer's own page from your computer, so that retailer sees your IP address, as with any visit.
+It never sends your name, email, account, location, browsing history or any price you see, and the server keeps no IP address for the usage notes. A live check runs on your computer and your own internet connection, so the retailers involved see your IP address, as with any visit.
 
 ## When this version stops working
 

@@ -11,10 +11,14 @@
 
 [HomeGadgets.ca](https://www.homegadgets.ca) compares what Canadian retailers
 charge for electronics and appliances, in Canadian dollars. This repository is
-the public home of the tools that use that data outside the website: what each
-one is, where it stands, how to install it, and what it sends.
+the public home of the five tools that use that data outside the website: the
+Android app, the Chrome extension, Price Now for Windows, the MCP server and
+the API. For each one: what it is, where it stands, how to install it, and what
+it sends.
 
-There is no source code in this repository. The MCP server and the API are
+There is no source code for the tools in this repository; `tests/` holds two
+small checks for this documentation (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+The MCP server and the API are
 hosted services, the extension is installed from the Chrome Web Store, and the
 Price Now installer is attached to this repository's
 [Releases](https://github.com/madriz/homegadgets-tools/releases/latest).
@@ -23,11 +27,11 @@ Price Now installer is attached to this repository's
 
 | Tool | Status | What it is | Page on homegadgets.ca |
 |------|--------|------------|------------------------|
-| **MCP server** | Live | A remote MCP server an AI assistant can call for Canadian prices. No key. | [/mcp](https://www.homegadgets.ca/mcp) |
-| **Public API** | Live | A read-only REST API for Canadian prices: anonymous, free key, or Live tier. | [/api](https://www.homegadgets.ca/api) |
-| **Browser extension** | Live in Chrome (0.4.5). Not in Edge Add-ons yet. | Click it on a Canadian retailer product page to see the lowest price we recorded. | [/extension](https://www.homegadgets.ca/extension) |
-| **Price Now** (Windows) | **Experimental** | A Windows app that checks a product's price live, from your own computer. | [/apps/price-now](https://www.homegadgets.ca/apps/price-now) |
 | **Android app** | Coming soon | Not available yet. | |
+| **Chrome extension** | Live in Chrome (0.5.0). Not in Edge Add-ons yet. | Click it on a Canadian retailer product page to see the lowest price we recorded. | [/extension](https://www.homegadgets.ca/extension) |
+| **Price Now for Windows** | **Experimental** | A Windows app that checks a product's price live, from your own computer. | [/apps/price-now](https://www.homegadgets.ca/apps/price-now) |
+| **MCP server** | Live | A remote MCP server an AI assistant can call for Canadian prices. No key. | [/mcp](https://www.homegadgets.ca/mcp) |
+| **API** | Live | A read-only REST API for Canadian prices: anonymous, free key, or Live tier. | [/api](https://www.homegadgets.ca/api) |
 
 Every tool is read-only: it reports prices and links, and never places an
 order. Every price is from a Canadian retailer or brand store, in CAD.
@@ -82,7 +86,7 @@ Machine-readable: <https://www.homegadgets.ca/public/v1/openapi.json>.
 |--------|---------------|-----------|-----------------|
 | Anonymous | Nothing to ask for | 25 lookups a day per caller, at most 5 products per answer | Recorded prices: the two cheapest in-stock offers and a count of retailers |
 | Free key | The form on [/api](https://www.homegadgets.ca/api) (name and email) | 500 lookups a day per key | Same as anonymous |
-| Live tier | Issued by hand to approved partners, through [/contact](https://www.homegadgets.ca/contact) | Per key | A price fetched at the moment you ask, with the full per-retailer list (up to about 90 seconds) |
+| Live tier | Issued by hand to approved partners, through [/contact](https://www.homegadgets.ca/contact) | Per key | A price checked at the moment you ask, with the full per-retailer list |
 
 Search the catalogue:
 
@@ -102,9 +106,9 @@ body that says why.
 
 Guide: [docs/public-api.md](docs/public-api.md).
 
-## Browser extension
+## Chrome extension
 
-**HomeGadgets Price Check**, version 0.4.5, in the
+**HomeGadgets Price Check**, version 0.5.0, in the
 [Chrome Web Store](https://chromewebstore.google.com/detail/homegadgets-price-check/lfmjfgondkackobifkklnajlinilaeel).
 It is not in the Microsoft Edge Add-ons store yet.
 
@@ -121,16 +125,26 @@ has no coupons, and puts no number on its icon.
 **Recorded prices, not live.** Every price is one we recorded, with its date.
 Check the retailer before you buy.
 
+**Licence screen (since 0.5.0):** the first time you open the panel, it asks
+you to accept the
+[licence agreement](https://www.homegadgets.ca/extension/licence). Commission
+(affiliate) links are used only after you accept. Until then, the panel still
+shows prices, and its retailer links are plain links with no affiliate tag. A
+commission cookie can be set only when you click a retailer link in the panel.
+The extension never sets a cookie itself and never changes a link on a page.
+
 **Permissions:** `activeTab` (the one tab you clicked it on, after the click),
 `scripting` (to read the product details that page publishes, after the click)
-and `storage` (your language choice and a random number used for anonymous
-usage counts, kept on your device). It asks for no access to any website.
+and `storage` (your language choice, your answer to the licence screen and a
+random number used for anonymous usage counts, kept on your device). It asks
+for no access to any website.
 
 **Privacy:** after a click on a retailer site we follow, it sends the page
 address, the product details the page publishes, and a model number if the
 page shows one. It counts five anonymous usage events, each the result of a
-click. Some links are affiliate links. Full policy:
-<https://www.homegadgets.ca/extension#privacy>.
+click. Your answer to the licence screen is never sent on its own; after you
+accept, a link to a retailer carries a short marker saying so. Some links are
+affiliate links. Full policy: <https://www.homegadgets.ca/extension#privacy>.
 
 Guide: [docs/browser-extension.md](docs/browser-extension.md).
 
@@ -140,13 +154,15 @@ Read the caution notice at the top of this page before you download it.
 
 **What it does:** searches the HomeGadgets catalogue and checks a product's
 price live, from your own computer and your own internet connection, at the
-moment you ask. A live check reads the retailer's own page, so it can take a
-while, and some retailers do not answer.
+moment you ask.
 
 **System requirements:** Windows 10 or Windows 11, 64-bit; Microsoft Edge
-WebView2 (already in Windows 11; the installer downloads it if missing); about
-90 MB for the installer; an internet connection whenever you use the app.
-There is no Mac or Linux version.
+WebView2 (already in Windows 11; the installer downloads it if missing);
+94.7 MB for the installer; an internet connection whenever you use the app.
+macOS and Linux will come soon.
+
+**Current version:** 0.4.2612, built 2026-12-04. It stops working on
+2027-01-31.
 
 **Download:** `HomeGadgets-windows-x64-setup.exe` from this repository's
 [Releases](https://github.com/madriz/homegadgets-tools/releases/latest). Each release
@@ -184,9 +200,8 @@ notes: first run, each launch, each search (the text typed), each product
 looked up, and for a live check how many retailers answered, how long it took
 and whether it worked. Never a price. It never sends an account, name, email,
 location or browsing history, and the server keeps no IP address for these
-notes. A live
-check contacts the retailer's website directly from your computer, so that
-retailer sees your IP address, as with any visit.
+notes. A live check runs on your computer and your own internet connection, so
+the retailers involved see your IP address, as with any visit.
 
 **Privacy:** [docs/price-now.md#privacy](docs/price-now.md#privacy) and
 <https://www.homegadgets.ca/privacy>.
