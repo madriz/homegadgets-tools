@@ -28,7 +28,7 @@ dépôt.
 
 | Outil | État | Ce que c'est | Page sur homegadgets.ca |
 |-------|------|--------------|-------------------------|
-| **Application Android** | Bientôt | Pas encore offerte. | |
+| **Application Android** | Sur Google Play (1.1.0) | Cherchez, lisez un code-barres, voyez les 10 meilleures offres neuves et un graphique des prix sur 90 jours, et suivez des produits avec des alertes de prix. Aucun compte. | [/fr/apps/android](https://www.homegadgets.ca/fr/apps/android) |
 | **Extension Chrome** | Offerte dans Chrome (0.5.0). Pas encore dans Edge Add-ons. | Cliquez-la sur la page d'un produit chez un détaillant canadien pour voir le prix le plus bas que nous avons relevé. | [/fr/extension](https://www.homegadgets.ca/fr/extension) |
 | **Price Now pour Windows** | **Expérimental** | Une application Windows qui vérifie le prix d'un produit en direct, depuis votre propre ordinateur. | [/fr/apps/price-now](https://www.homegadgets.ca/fr/apps/price-now) |
 | **Serveur MCP** | En service | Un serveur MCP distant qu'un assistant IA peut appeler pour obtenir des prix canadiens. Aucune clé. | [/fr/mcp](https://www.homegadgets.ca/fr/mcp) |
@@ -197,7 +197,39 @@ distribué sous sa propre licence :
 
 ## Application Android
 
-Bientôt.
+<!-- PLAY_LISTING_URL : espace réservé. Remplacez chaque PLAY_LISTING_URL de ce
+fichier, de README.md et de docs/fr/application-android.md par l'adresse
+publique de la fiche Google Play le jour où l'application est publique. -->
+<a href="PLAY_LISTING_URL"><img src="docs/images/badges/google-play-fr-ca.png" alt="Disponible sur Google Play" height="80"></a>
+
+**HomeGadgets** pour Android, version 1.1.0, sur Google Play. Canada
+seulement.
+
+**Ce qu'elle fait :**
+
+* Chercher dans le catalogue de HomeGadgets par nom, marque ou numéro de
+  modèle.
+* Lire le code-barres d'un produit avec l'appareil photo. L'image reste sur
+  votre téléphone ; seul le numéro du code-barres est envoyé.
+* Pour un produit, les 10 meilleures offres neuves que nous avons relevées,
+  chacune avec son détaillant et sa date, et un graphique des prix sur 90 jours.
+* Une liste de suivi, avec des alertes de prix affichées dans l'application.
+* Un lien vers la page complète du produit sur homegadgets.ca.
+* En anglais et en français.
+* Aucun compte : il n'y a rien à quoi se connecter.
+
+**Configuration requise :** Android 7.0 ou plus récent (niveau d'API 24) et une
+connexion Internet.
+
+**Ce qu'elle envoie :** vos recherches (le texte tapé ou le numéro du
+code-barres lu), les produits que vous suivez et vos choix d'alertes, ainsi
+qu'un identifiant aléatoire créé sur votre téléphone. Elle n'envoie jamais
+votre nom, votre courriel ni votre emplacement.
+
+**Licence :** <https://www.homegadgets.ca/fr/apps/android/licence>.
+**Confidentialité :** <https://www.homegadgets.ca/fr/apps/android/privacy>.
+
+Guide : [docs/fr/application-android.md](docs/fr/application-android.md).
 
 ## Sécurité, contributions, modifications
 

@@ -3,6 +3,14 @@
 Les modifications notables du dépôt HomeGadgets.ca Tools et des outils qu'il
 documente sont listées ici. Les dates sont en UTC. [English](CHANGELOG.md)
 
+## PLAY_DAY_DATE
+
+<!-- PLAY_DAY_DATE : remplacez par la date (UTC) où l'application est publique sur Google Play. -->
+
+- PLAY_DAY_DATE : application Android 1.1.0 sur Google Play : la ligne du tableau, la section du README et le badge Google Play (anglais et français canadien), liés à la fiche.
+- PLAY_DAY_DATE : ajout de `docs/android-app.md` et de `docs/fr/application-android.md` : installation, utilisation, autorisations, confidentialité (Android 7.0 ou plus récent, Canada seulement, aucun compte).
+- PLAY_DAY_DATE : `versions.json` indique que l'application Android est publiée ; `tests/version_check.py` exige donc sa version dans les deux README.
+
 ## 2026-12-08
 
 - 2026-12-08 : version de l'extension Chrome changée de 0.4.5 à 0.5.0 dans les README, `docs/browser-extension.md` et `docs/fr/installation.md`.

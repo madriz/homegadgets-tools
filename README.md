@@ -27,7 +27,7 @@ Price Now installer is attached to this repository's
 
 | Tool | Status | What it is | Page on homegadgets.ca |
 |------|--------|------------|------------------------|
-| **Android app** | Coming soon | Not available yet. | |
+| **Android app** | Live on Google Play (1.1.0) | Search, scan a barcode, see the top 10 new offers and a 90-day price chart, and keep a watchlist with price alerts. No account. | [/apps/android](https://www.homegadgets.ca/apps/android) |
 | **Chrome extension** | Live in Chrome (0.5.0). Not in Edge Add-ons yet. | Click it on a Canadian retailer product page to see the lowest price we recorded. | [/extension](https://www.homegadgets.ca/extension) |
 | **Price Now for Windows** | **Experimental** | A Windows app that checks a product's price live, from your own computer. | [/apps/price-now](https://www.homegadgets.ca/apps/price-now) |
 | **MCP server** | Live | A remote MCP server an AI assistant can call for Canadian prices. No key. | [/mcp](https://www.homegadgets.ca/mcp) |
@@ -213,7 +213,36 @@ Guide: [docs/price-now.md](docs/price-now.md).
 
 ## Android app
 
-Coming soon.
+<!-- PLAY_LISTING_URL: placeholder. Replace every PLAY_LISTING_URL in this
+file, README.fr.md and docs/android-app.md with the public Google Play listing
+URL on the day the app is public. -->
+<a href="PLAY_LISTING_URL"><img src="docs/images/badges/google-play-en.png" alt="Get it on Google Play" height="80"></a>
+
+**HomeGadgets** for Android, version 1.1.0, live on Google Play. Canada only.
+
+**What it does:**
+
+* Search the HomeGadgets catalogue by name, brand or model number.
+* Scan a product's barcode with the camera. The picture stays on your phone;
+  only the barcode number is sent.
+* For a product, the top 10 new offers we recorded, each with its retailer and
+  date, and a 90-day price chart.
+* A watchlist, with price alerts listed in the app.
+* A link to the product's full page on homegadgets.ca.
+* English and French.
+* No account: there is nothing to sign in to.
+
+**System requirements:** Android 7.0 or later (API level 24), and an internet
+connection.
+
+**What it sends:** your searches (the text you type, or the barcode number you
+scan), the products you watch and your alert choices, and a random id made on
+your phone. It never sends your name, email or location.
+
+**Licence:** <https://www.homegadgets.ca/apps/android/licence>.
+**Privacy:** <https://www.homegadgets.ca/apps/android/privacy>.
+
+Guide: [docs/android-app.md](docs/android-app.md).
 
 ## Security, contributing, changes
 

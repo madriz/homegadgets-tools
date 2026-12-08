@@ -147,4 +147,5 @@ cesse de fonctionner à une date fixe, indiquée dans ses notes de version.
 
 ## Application Android
 
-Bientôt.
+HomeGadgets pour Android, version 1.1.0, sur Google Play. Guide complet :
+[application-android.md](application-android.md).
