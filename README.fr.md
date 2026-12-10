@@ -197,10 +197,7 @@ distribué sous sa propre licence :
 
 ## Application Android
 
-<!-- PLAY_LISTING_URL : espace réservé. Remplacez chaque PLAY_LISTING_URL de ce
-fichier, de README.md et de docs/fr/application-android.md par l'adresse
-publique de la fiche Google Play le jour où l'application est publique. -->
-<a href="PLAY_LISTING_URL"><img src="docs/images/badges/google-play-fr-ca.png" alt="Disponible sur Google Play" height="80"></a>
+<a href="https://play.google.com/store/apps/details?id=ca.homegadgets.app&hl=fr_CA"><img src="docs/images/badges/google-play-fr-ca.png" alt="Disponible sur Google Play" height="80"></a>
 
 **HomeGadgets** pour Android, version 1.1.0, sur Google Play. Canada
 seulement.

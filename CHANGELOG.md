@@ -3,13 +3,11 @@
 All notable changes to the HomeGadgets.ca Tools repository and the tools it
 documents are listed here. Dates are UTC. [Français](CHANGELOG.fr.md)
 
-## PLAY_DAY_DATE
+## 2026-12-10
 
-<!-- PLAY_DAY_DATE: replace with the UTC date the app is public on Google Play. -->
-
-- PLAY_DAY_DATE: Android app 1.1.0 live on Google Play: the table row, the README section and the Google Play badge (EN and fr-CA), linked to the listing.
-- PLAY_DAY_DATE: `docs/android-app.md` and `docs/fr/application-android.md` added: install, use, permissions, privacy (Android 7.0 or later, Canada only, no account).
-- PLAY_DAY_DATE: `versions.json` states the Android app as live, so `tests/version_check.py` requires its version in both READMEs.
+- 2026-12-10: Android app 1.1.0 live on Google Play: the table row, the README section and the Google Play badge (EN and fr-CA), linked to the listing.
+- 2026-12-10: `docs/android-app.md` and `docs/fr/application-android.md` added: install, use, permissions, privacy (Android 7.0 or later, Canada only, no account).
+- 2026-12-10: `versions.json` states the Android app as live, so `tests/version_check.py` requires its version in both READMEs.
 
 ## 2026-12-08
 

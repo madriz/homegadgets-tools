@@ -213,10 +213,7 @@ Guide: [docs/price-now.md](docs/price-now.md).
 
 ## Android app
 
-<!-- PLAY_LISTING_URL: placeholder. Replace every PLAY_LISTING_URL in this
-file, README.fr.md and docs/android-app.md with the public Google Play listing
-URL on the day the app is public. -->
-<a href="PLAY_LISTING_URL"><img src="docs/images/badges/google-play-en.png" alt="Get it on Google Play" height="80"></a>
+<a href="https://play.google.com/store/apps/details?id=ca.homegadgets.app"><img src="docs/images/badges/google-play-en.png" alt="Get it on Google Play" height="80"></a>
 
 **HomeGadgets** for Android, version 1.1.0, live on Google Play. Canada only.
 

@@ -4,13 +4,11 @@
 <https://www.homegadgets.ca/fr/apps/android>.
 [English](../android-app.md)
 
-<!-- PLAY_LISTING_URL : espace réservé. Remplacez-le par l'adresse publique de
-la fiche Google Play le jour où l'application est publique. -->
-<a href="PLAY_LISTING_URL"><img src="../images/badges/google-play-fr-ca.png" alt="Disponible sur Google Play" height="80"></a>
+<a href="https://play.google.com/store/apps/details?id=ca.homegadgets.app&hl=fr_CA"><img src="../images/badges/google-play-fr-ca.png" alt="Disponible sur Google Play" height="80"></a>
 
 ## Installation
 
-1. Ouvrez la fiche sur Google Play : PLAY_LISTING_URL
+1. Ouvrez la fiche sur Google Play : https://play.google.com/store/apps/details?id=ca.homegadgets.app&hl=fr_CA
 2. Choisissez **Installer**.
 3. Ouvrez HomeGadgets depuis la liste de vos applications.
 
