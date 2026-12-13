@@ -36,6 +36,31 @@ Price Now installer is attached to this repository's
 Every tool is read-only: it reports prices and links, and never places an
 order. Every price is from a Canadian retailer or brand store, in CAD.
 
+## For agents
+
+Machine-readable entry points for AI agents and other programs. No key, no
+account.
+
+| What | Where |
+|------|-------|
+| Site summary for language models | <https://www.homegadgets.ca/llms.txt> |
+| OpenAPI 3.1 description of the public API | <https://www.homegadgets.ca/public/v1/openapi.json> |
+| Plugin manifest | <https://www.homegadgets.ca/.well-known/ai-plugin.json> |
+| MCP server (streamable HTTP, no authentication) | `https://mcp.homegadgets.ca/mcp` |
+| MCP registry entry for that server | [server.json](server.json) (`ca.homegadgets/prices`) |
+
+**Usage limits, as published on <https://www.homegadgets.ca/api>:**
+
+* "25 lookups a day per caller, at most 5 products per answer. The same
+  question again within the hour is free."
+* "One address collects at most 100 a day, however many clients it presents."
+* Free key: "500 lookups a day per key, reset at 00:00 UTC."
+* "A spent daily budget will not free up before 00:00 UTC." Tell your user
+  when it resets instead of retrying.
+
+The MCP server and the API each have their own allowance. Details:
+[MCP server](#mcp-server) and [Public API](#public-api) below.
+
 ## MCP server
 
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server over

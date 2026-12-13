@@ -38,6 +38,33 @@ Chaque outil est en lecture seule : il donne des prix et des liens, et ne passe
 jamais de commande. Chaque prix vient d'un détaillant canadien ou d'une
 boutique de marque, en dollars canadiens.
 
+## Pour les agents
+
+Points d'entrée lisibles par machine pour les agents IA et les autres
+programmes. Aucune clé, aucun compte.
+
+| Quoi | Où |
+|------|----|
+| Résumé du site pour les modèles de langage (en anglais) | <https://www.homegadgets.ca/llms.txt> |
+| Description OpenAPI 3.1 de l'API publique | <https://www.homegadgets.ca/public/v1/openapi.json> |
+| Manifeste de plugiciel | <https://www.homegadgets.ca/.well-known/ai-plugin.json> |
+| Serveur MCP (HTTP diffusable, sans authentification) | `https://mcp.homegadgets.ca/mcp` |
+| Fiche de ce serveur pour le registre MCP | [server.json](server.json) (`ca.homegadgets/prices`) |
+
+**Limites d'utilisation, telles que publiées sur <https://www.homegadgets.ca/fr/api> :**
+
+* « 25 recherches par jour par appelant, au plus 5 produits par réponse. La
+  même question reposée dans l'heure est gratuite. »
+* « Une même adresse obtient au plus 100 recherches par jour, quel que soit le
+  nombre de clients qu'elle présente. »
+* Clé gratuite : « 500 recherches par jour par clé, réinitialisées à 00 h 00
+  UTC. »
+* « Un quota quotidien épuisé ne se libérera pas avant 00:00 UTC. » Dites à
+  votre utilisateur quand la limite sera réinitialisée au lieu de réessayer.
+
+Le serveur MCP et l'API ont chacun leur propre quota. Détails :
+[Serveur MCP](#serveur-mcp) et [API publique](#api-publique) ci-dessous.
+
 ## Serveur MCP
 
 Un serveur [Model Context Protocol](https://modelcontextprotocol.io) distant,

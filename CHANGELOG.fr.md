@@ -3,7 +3,27 @@
 Les modifications notables du dépôt HomeGadgets.ca Tools et des outils qu'il
 documente sont listées ici. Les dates sont en UTC. [English](CHANGELOG.md)
 
+## 2026-12-12
+
+- 2026-12-12 : ajout de `server.json` : la fiche du registre MCP pour le serveur distant `https://mcp.homegadgets.ca/mcp` (nom `ca.homegadgets/prices`, HTTP diffusable, à distance seulement), selon le schéma officiel du registre du 2025-12-11.
+- 2026-12-12 : section « Pour les agents » ajoutée aux deux README : liens vers `/llms.txt`, la description OpenAPI, le manifeste de plugiciel, le point d'accès MCP et `server.json`, et les limites d'utilisation citées telles que publiées sur <https://www.homegadgets.ca/api> et <https://www.homegadgets.ca/fr/api>.
+- 2026-12-12 : page d'accueil du dépôt fixée à <https://www.homegadgets.ca> et sujets (topics) ajoutés pour la recherche sur GitHub.
+- 2026-12-12 : `versions.json` comparé à ce qui est publié : application Android 1.1.0 sur Google Play, extension Chrome 0.5.0 dans le Chrome Web Store, Price Now 0.4.2612 comme dernière version ici. Aucun changement nécessaire.
+
 ## 2026-12-10
+
+### Application Android 1.1.0
+
+Sur Google Play depuis le 2026-12-10. Nouveautés de la version 1.1.0, comme sur la fiche Google Play :
+
+- Jusqu'à 10 offres neuves par produit, triées par prix. Boîte ouverte, remis à neuf, égratigné/bosselé, usagé : chaque état a sa section.
+- Graphique des prix neufs sur 90 jours.
+- Lien vers la fiche complète sur HomeGadgets.ca.
+- Présentation au démarrage, avec le contrat de licence. Sans votre accord, les liens sont ordinaires, sans commission.
+- Commentaires depuis l'écran À propos.
+- Les deux orientations et les tablettes, zones tactiles plus grandes.
+
+### Ce dépôt
 
 - 2026-12-10 : application Android 1.1.0 sur Google Play : la ligne du tableau, la section du README et le badge Google Play (anglais et français canadien), liés à la fiche.
 - 2026-12-10 : ajout de `docs/android-app.md` et de `docs/fr/application-android.md` : installation, utilisation, autorisations, confidentialité (Android 7.0 ou plus récent, Canada seulement, aucun compte).

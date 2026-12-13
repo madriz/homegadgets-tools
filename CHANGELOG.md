@@ -3,7 +3,27 @@
 All notable changes to the HomeGadgets.ca Tools repository and the tools it
 documents are listed here. Dates are UTC. [Français](CHANGELOG.fr.md)
 
+## 2026-12-12
+
+- 2026-12-12: `server.json` added: the MCP registry entry for the remote server at `https://mcp.homegadgets.ca/mcp` (name `ca.homegadgets/prices`, streamable HTTP, remote only), following the official registry schema of 2025-12-11.
+- 2026-12-12: "For agents" section added to both READMEs: links to `/llms.txt`, the OpenAPI description, the plugin manifest, the MCP endpoint and `server.json`, and the usage limits quoted as published on <https://www.homegadgets.ca/api> and <https://www.homegadgets.ca/fr/api>.
+- 2026-12-12: Repository homepage set to <https://www.homegadgets.ca>, and topics added for search on GitHub.
+- 2026-12-12: `versions.json` checked against what is live: Android app 1.1.0 on Google Play, Chrome extension 0.5.0 in the Chrome Web Store, Price Now 0.4.2612 as the latest release here. No change needed.
+
 ## 2026-12-10
+
+### Android app 1.1.0
+
+Live on Google Play on 2026-12-10. What's new in 1.1.0, as on the Google Play listing:
+
+- Up to 10 new offers per product, sorted by price. Open box, refurbished, scratch & dent and used offers each have their own labelled section.
+- A 90-day chart of new prices.
+- A link to the product's full page on HomeGadgets.ca.
+- A short tour on first launch, with the licence agreement. Until you accept it, store links are plain links that earn no commission.
+- Send feedback from the About screen.
+- Works in both orientations and on tablets, with larger touch targets.
+
+### This repository
 
 - 2026-12-10: Android app 1.1.0 live on Google Play: the table row, the README section and the Google Play badge (EN and fr-CA), linked to the listing.
 - 2026-12-10: `docs/android-app.md` and `docs/fr/application-android.md` added: install, use, permissions, privacy (Android 7.0 or later, Canada only, no account).

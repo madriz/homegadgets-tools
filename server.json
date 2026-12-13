@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ca.homegadgets/prices",
+  "title": "HomeGadgets.ca Canadian Prices",
+  "description": "Canadian prices in CAD for electronics and appliances. Read-only, no key, Canada only.",
+  "version": "0.9.0-beta",
+  "websiteUrl": "https://www.homegadgets.ca/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.homegadgets.ca/mcp"
+    }
+  ]
+}
